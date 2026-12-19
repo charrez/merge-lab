@@ -4,3 +4,4 @@ package mergelab
 // Join joins two parts with a slash.
 func Join(a, b string) string { return a + "/" + b }
 // advisory 4
+// advisory 5
