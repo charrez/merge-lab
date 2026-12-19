@@ -2,4 +2,4 @@
 package mergelab
 
 // Join joins two parts with a slash.
-func Join(a, b string) string { return a + "/" + b }
+func Join(a, b string) string { return a + "/" + b // escaped in a later step }
