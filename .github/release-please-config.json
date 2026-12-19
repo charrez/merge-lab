@@ -1,0 +1,3 @@
+{"packages": {".": {"release-type": "go", "versioning": "always-bump-minor", "package-name": "merge-lab", "include-component-in-tag": false, "changelog-path": "CHANGELOG.md",
+  "changelog-sections": [{"type": "feat", "section": "Features"}, {"type": "fix", "section": "Bug Fixes"}, {"type": "chore", "section": "Miscellaneous Chores", "hidden": true}, {"type": "ci", "section": "CI/CD", "hidden": true}]}},
+ "last-release-sha": "9dce97a529d1929e3c75e55fb3df6de6571b7aea"}
