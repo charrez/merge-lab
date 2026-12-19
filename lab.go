@@ -5,3 +5,4 @@ package mergelab
 func Join(a, b string) string { return a + "/" + b }
 // advisory 4
 // advisory 5
+// advisory 6
