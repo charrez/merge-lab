@@ -7,3 +7,4 @@ func TestJoin(t *testing.T) {
 		t.Fatalf("Join = %q", got)
 	}
 }
+// h6c
