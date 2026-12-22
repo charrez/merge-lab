@@ -8,3 +8,4 @@ func Join(a, b string) string { return a + "/" + b }
 // advisory 6
 // h6a
 // h6b
+// h6d
